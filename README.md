@@ -4,19 +4,43 @@
 
 # Flowstream IPTV
 
-**Flowstream IPTV** is a multi-platform OTT/IPTV streaming portal and management suite supporting Live TV, Movies (VOD), and Series across Web, Mobile, and Smart TVs.
+**Flowstream IPTV** is a complete, multi-platform OTT/IPTV streaming portal and Master Controller suite built for Live TV, Movies (VOD), and Series across Web, Mobile, and Smart TVs.
 
 <p align="center">
   <img src="img/flowstream_bg.jpg" alt="Flowstream IPTV Banner" width="100%">
 </p>
 
-## System Functions
-- **Live TV Streaming**: Real-time HLS / MPEG-TS channel playback with category filtering, favorites, and low-latency switching.
+---
+
+## Full System Functions
+
+### 1. Streaming & Playback
+- **Live TV Streaming**: Real-time HLS & MPEG-TS channel playback with category filtering, favorites, and fast channel switching.
 - **Movies (VOD) & Series**: On-demand cinema catalog and episodic boxsets with poster previews, search, and resume playback.
-- **VIP Gift Code & Account Login**: Dual authentication supporting one-tap VIP Gift Codes and Username/Password credentials.
-- **Device MAC Binding & Security**: Automatic Device MAC detection, concurrent session control, and anti-tamper protection.
-- **Backend Controller Dashboard**: Centralized admin panel for managing playlists, active devices, VIP vouchers, flash ads, announcements, and branding.
-- **Multi-Theme UI**: Switchable portal themes optimized for both remote-control TV navigation and touch/desktop browsers.
+- **Multi-Theme Portal**: Switchable UI themes optimized for both Smart TV remote-control navigation and desktop/mobile touchscreens.
+
+### 2. Authentication & Security
+- **VIP Gift Code & Account Login**: Dual sign-in supporting one-tap VIP Gift Codes and Username/Password credentials.
+- **Device MAC Binding**: Automatic Device MAC detection with 1-to-1 device locking and license transfer support.
+- **Emergency Kill Switch & Ban/Kill**: Instant remote device revocation, concurrent session limits, and anti-tamper protection.
+
+### 3. Master Controller (Admin Dashboard)
+- **Live Connected Devices**: Real-time table of active Web, Android TV, Mobile, iOS, and Smart TV connections with IP, platform, and last-seen status.
+- **Devices & Licenses**: Activate/generate MACs, search devices, check license expiry, transfer licenses, and track expiring subscriptions.
+- **Live Streams & Playlists**: Monitor live stream activity, manage active playlists, and configure Xtream server endpoints.
+- **Client Apps & OTA**: Manage Android TV, Mobile APK, Apple iOS, and Samsung Tizen .wgt builds and over-the-air (OTA) updates.
+- **Monetization & Announcements**: Built-in VIP voucher generator, PayMongo payment integration, flash ads, and broadcast ticker/popup announcements.
+
+---
+
+## Advantages of Flowstream IPTV
+- **All-in-One Ecosystem**: Combines the player apps (Web, Android TV, Mobile, iOS, Tizen) and the Master Controller in one unified system.
+- **Zero-Hassle Device Control**: Instant MAC activation, license transfers, and an Emergency Kill Switch give admins full control over every connected screen.
+- **Flexible Monetization**: Supports both VIP Gift Codes and automated PayMongo online payments out of the box.
+- **White-Label Ready**: Custom logo, background, themes, and app branding can be updated centrally without rebuilding everything from scratch.
+- **Low-Latency & Lightweight**: Optimized for smooth playback on both high-end mobile devices and Smart TVs.
+
+---
 
 ## Supported Platforms
 - **Web Player** — Modern glassmorphic browser portal
