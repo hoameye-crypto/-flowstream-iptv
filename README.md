@@ -18,15 +18,6 @@
 - **Backend Controller Dashboard**: Centralized admin panel for managing playlists, active devices, VIP vouchers, flash ads, announcements, and branding.
 - **Multi-Theme UI**: Switchable portal themes optimized for both remote-control TV navigation and touch/desktop browsers.
 
-## App Previews
-| Home | Live TV |
-| :---: | :---: |
-| <img src="img/screenshot_1_home.jpg" alt="Home" width="400"> | <img src="img/screenshot_2_livetv.jpg" alt="Live TV" width="400"> |
-
-| Movies (VOD) | Series |
-| :---: | :---: |
-| <img src="img/screenshot_3_movies.jpg" alt="Movies" width="400"> | <img src="img/screenshot_4_series.jpg" alt="Series" width="400"> |
-
 ## Supported Platforms
 - **Web Player** — Modern glassmorphic browser portal
 - **Android TV / Firestick** — Native APK optimized for D-pad / Leanback navigation
