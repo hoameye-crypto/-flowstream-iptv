@@ -44,3 +44,8 @@ Switch between **7 distinct visual themes** from the admin dashboard with instan
 - **Android Mobile**
 - **Apple iOS**
 - **Samsung Smart TV**
+
+---
+
+## Contact
+For inquiries or more information, email: **hoameye@gmail.com**
