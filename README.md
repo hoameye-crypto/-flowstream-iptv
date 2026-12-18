@@ -42,6 +42,22 @@
 
 ---
 
+## Live Real-Time Theme Selection (7 Built-In Themes)
+Admins can select and switch between **7 different themes** from the Master Controller, and all connected **Web Players** and **Android TV / Mobile APKs** automatically switch themes live without reloading:
+- **Theme 1: Cinema** — Modern Cinema SmartOne style
+- **Theme 2: Hotel IPTV** — Hospitality layout with digital clock header & custom wallpaper
+- **Theme 3: Netflix Hub** — Giant hero billboard banner & horizontal scrolling rails
+- **Theme 4: Disney+ & Prime** — Cosmic blue 4K IMAX billboard & 3 brand tiles
+- **Theme 5: Apple TV+** — Frosted glassmorphism & deep obsidian jet-black aesthetic
+- **Theme 6: TiviMate 5.3** — Left navigation rail with live clock & quick decoder controls
+- **Theme 7: XCIPTV** — Bento grid with vibrant blue, indigo & orange cards
+
+<p align="center">
+  <img src="img/flowstream_themes.jpg" alt="Flowstream IPTV Theme Selector" width="100%">
+</p>
+
+---
+
 ## Supported Platforms
 - **Web Player** — Modern glassmorphic browser portal
 - **Android TV / Firestick** — Native APK optimized for D-pad / Leanback navigation
