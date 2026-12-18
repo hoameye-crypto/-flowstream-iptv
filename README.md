@@ -7,7 +7,7 @@
 **Flowstream IPTV** is a complete, multi-platform OTT/IPTV streaming portal and Master Controller suite built for Live TV, Movies (VOD), and Series across Web, Mobile, and Smart TVs.
 
 <p align="center">
-  <img src="img/flowstream_bg.jpg" alt="Flowstream IPTV Banner" width="100%">
+  <img src="img/flowstream_dashboard.jpg" alt="Flowstream IPTV Dashboard" width="100%">
 </p>
 
 ---
